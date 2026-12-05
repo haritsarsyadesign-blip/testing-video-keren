@@ -1,0 +1,4 @@
+# Harits Portfolio — Remotion
+Extract the ZIP. Upload the contents (not ZIP itself) to a private GitHub repository, including `.github/workflows/render.yml`. If the upload UI skips hidden folders, create that file manually with the supplied contents. Actions > Render Remotion Video > Run workflow > completed run > Artifacts > Harits-Portfolio. Alternatively locally run `npm install` then `npm run studio` or `npm run render`.
+
+1080x1920, 30 fps, 692 frames. Source videos muted; supplied VO and selected SFX. No music. Approximate phrase timing in `src/Portfolio.tsx` (`scenes` array), palette based on the upper-right reference. This project has not been rendered or visually validated in the current environment. Adjust timing and layout in Studio after first render. All animations use deterministic frame-based Remotion interpolation.
